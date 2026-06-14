@@ -1,0 +1,129 @@
+{
+  "users": [
+    {
+      "_id": "01a6ba21-062d-414f-b228-62927fb9b458",
+      "createdAt": "2026-06-14T07:22:50.038Z",
+      "updatedAt": "2026-06-14T07:22:50.038Z",
+      "username": "Tamanna verma",
+      "email": "tamannaverma7389@gmail.com",
+      "password": "$2a$10$t28e2ofDkcrMyqXmny6hCOeotToxBANC3XDVvHRxI04xBxVvOP3IS",
+      "role": "citizen",
+      "medicalInfo": {
+        "bloodType": "",
+        "allergies": "",
+        "conditions": ""
+      },
+      "contacts": [],
+      "language": "en",
+      "theme": "dark"
+    }
+  ],
+  "reports": [
+    {
+      "_id": "8892f250-0c16-4bd5-bfe5-7395d5776dd2",
+      "createdAt": "2026-06-14T07:23:24.311Z",
+      "updatedAt": "2026-06-14T07:23:24.311Z",
+      "reporter": "01a6ba21-062d-414f-b228-62927fb9b458",
+      "type": "Fire Emergency",
+      "severity": 9,
+      "location": {
+        "lat": 23.258658563944632,
+        "lng": 77.4802178799852
+      },
+      "evidenceUrl": "",
+      "evidenceType": "none",
+      "aiSummary": "WARNING: High intensity fire detected in building structure with dense black smoke. Action required.",
+      "assignedAgency": "Municipal Fire & Rescue Dept",
+      "priority": "CRITICAL",
+      "status": "Pending"
+    },
+    {
+      "_id": "39c72730-6701-4e94-a2f7-435bdc811e01",
+      "createdAt": "2026-06-14T07:29:23.345Z",
+      "updatedAt": "2026-06-14T07:29:23.345Z",
+      "reporter": "01a6ba21-062d-414f-b228-62927fb9b458",
+      "type": "Device Shake SOS",
+      "severity": 10,
+      "location": {
+        "lat": 23.25873284682505,
+        "lng": 77.48010152519404
+      },
+      "evidenceUrl": "",
+      "evidenceType": "none",
+      "aiSummary": "PANIC SOS triggered by user via rapid single-tap command.",
+      "assignedAgency": "Standard Emergency Services",
+      "priority": "CRITICAL",
+      "status": "Pending"
+    }
+  ],
+  "audioReports": [],
+  "videoReports": [],
+  "imageReports": [
+    {
+      "_id": "817791e1-ba4e-4094-a0c2-303ac0c71678",
+      "createdAt": "2026-06-14T07:23:10.433Z",
+      "updatedAt": "2026-06-14T07:23:10.433Z",
+      "reporter": "01a6ba21-062d-414f-b228-62927fb9b458",
+      "imageUrl": "https://images.unsplash.com/photo-emergency-fire",
+      "detections": [
+        {
+          "label": "Fire",
+          "confidence": 0.94,
+          "box": {
+            "x": 80,
+            "y": 120,
+            "width": 220,
+            "height": 310
+          }
+        },
+        {
+          "label": "Smoke",
+          "confidence": 0.88,
+          "box": {
+            "x": 30,
+            "y": 10,
+            "width": 400,
+            "height": 200
+          }
+        }
+      ]
+    }
+  ],
+  "responderNetwork": [],
+  "notifications": [],
+  "logs": [
+    {
+      "_id": "722b51aa-75b9-418e-ad85-0c55c2a4ded0",
+      "createdAt": "2026-06-14T07:23:24.316Z",
+      "updatedAt": "2026-06-14T07:23:24.316Z",
+      "reportId": "8892f250-0c16-4bd5-bfe5-7395d5776dd2",
+      "message": "SOS alert triggered for Fire Emergency.",
+      "actor": "Tamanna verma"
+    },
+    {
+      "_id": "0f0cbca9-32fd-45b2-8e59-8c8ca2b03a5f",
+      "createdAt": "2026-06-14T07:23:24.320Z",
+      "updatedAt": "2026-06-14T07:23:24.320Z",
+      "reportId": "8892f250-0c16-4bd5-bfe5-7395d5776dd2",
+      "message": "AI Engine assigned agency: Municipal Fire & Rescue Dept (Priority: CRITICAL).",
+      "actor": "System"
+    },
+    {
+      "_id": "6640958f-c380-4992-a488-e15b02ce9832",
+      "createdAt": "2026-06-14T07:29:23.347Z",
+      "updatedAt": "2026-06-14T07:29:23.347Z",
+      "reportId": "39c72730-6701-4e94-a2f7-435bdc811e01",
+      "message": "SOS alert triggered for Device Shake SOS.",
+      "actor": "Tamanna verma"
+    },
+    {
+      "_id": "da7b6c18-466e-439a-94bf-4e93ed30f444",
+      "createdAt": "2026-06-14T07:29:23.348Z",
+      "updatedAt": "2026-06-14T07:29:23.348Z",
+      "reportId": "39c72730-6701-4e94-a2f7-435bdc811e01",
+      "message": "AI Engine assigned agency: Standard Emergency Services (Priority: CRITICAL).",
+      "actor": "System"
+    }
+  ],
+  "adminActions": []
+}
